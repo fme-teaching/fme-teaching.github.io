@@ -1,6 +1,57 @@
 var courses = 
 [
     {
+        "course_code": "NSWI101",
+        "course_institution": "Charles University",
+        "course_contact": "Jan Kofro\u0148",
+        "course_concepts": [
+            "Behavioural Equivalences",
+            "Behavioural Modelling",
+            "Labelled Transition Systems",
+            "Linear Temporal Logic (LTL)",
+            "Model Checking",
+            "Modelling",
+            "Process Algebra",
+            "Software Verification",
+            "Specification",
+            "Timed Automata",
+            "Temporal Logic"
+        ],
+        "course_tools": [
+            "NuSMV",
+            "Spin",
+            "Uppaal"
+        ],
+        "course_webpage": "https://d3s.mff.cuni.cz/teaching/nswi101",
+        "course_year_level": "MSc",
+        "course_reviewed": "2026/12/14",
+        "course_title": "System Behavior Models and Verification",
+        "course_country": "Czechia"
+    },
+    {
+        "course_code": "NSWI183",
+        "course_institution": "Charles University",
+        "course_contact": "Jan Kofro\u0148",
+        "course_concepts": [
+            "Deductive Software Verification",
+            "Induction",
+            "Logic",
+            "Proofs",
+            "Software Verification",
+            "Specification"
+        ],
+        "course_tools": [
+            "Dafny",
+            "Pivc"
+        ],
+        "course_webpage": "https://is.cuni.cz/studium/eng/predmety/index.php?do=predmet",
+        "course_title": "Program Semantics",
+        "course_country": "Czechia",
+        "course_year_level": [
+            "Unknown"
+        ]
+    },
+    {
         "course_code": "",
         "course_institution": "Karlsruhe Institute of Technology",
         "course_contact": "Mattias Ulbrich",
@@ -2771,6 +2822,7 @@ var tools =
     "PAT",
     "PRISM",
     "PVS/Isabelle",
+    "Pivc",
     "Prob",
     "Prolog",
     "Python",
@@ -2808,6 +2860,7 @@ var countries =
     "Brazil",
     "Canada",
     "Croatia",
+    "Czechia",
     "Finland",
     "France",
     "Germany",
