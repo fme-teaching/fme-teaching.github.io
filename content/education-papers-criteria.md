@@ -1,6 +1,6 @@
 ---
 title: "FAoC Education Papers – Acceptance Criteria"
-subtitle: "Papers on Formal Methods (FM) Teaching: Admission Criteria for Journals/Conferences"
+subtitle: "Papers on Formal Methods (FM) Teaching: Acceptance Criteria for Journals/Conferences"
 date: 2026-12-08
 lastmod: 2026-12-08
 draft: false
