@@ -30,7 +30,7 @@ image:
    - *Formal Aspects of Computing* (FAoC) has introduced a new paper category: **Education**.
    - Luigia is serving as the first Education Papers Editor (see the [FAoC Editorial Board](https://dl.acm.org/journal/fac/editorial-board)).
    - FMTea 2026 authors have been invited to submit extended versions of their papers to the journal.
-   - The evaluation criteria discussed at the previous meeting were refined, accepted, and will be published on the FAoC website.
+   - The evaluation criteria discussed at the previous meeting were refined, accepted, and will be published on the FAoC website. Until then, we can check them [here](/education-papers-criteria/).
    - At most one Education paper will be published per FAoC issue.
    - **Action:** Luigia will advertise the new paper category, starting through ACM channels and subsequently via broader mailing lists and other outreach methods.
 
