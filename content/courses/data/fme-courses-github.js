@@ -44,7 +44,8 @@ var courses =
             "Dafny",
             "Pivc"
         ],
-        "course_webpage": "https://is.cuni.cz/studium/eng/predmety/index.php?do=predmet",
+        "course_webpage": "https://is.cuni.cz/studium/eng/predmety/index.php?do=predmet&kod=NSWI183",
+        "course_reviewed": "2026/12/14",
         "course_title": "Program Semantics",
         "course_country": "Czechia",
         "course_year_level": [
