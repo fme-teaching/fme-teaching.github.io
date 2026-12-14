@@ -36,6 +36,7 @@ image:
 
 3. **Extending the Teaching Committee**
    - The committee agreed to invite Gustavo Carvalho to join as a new member. Gustavo co-chaired FMTea 2026 and is the first author of a FAoC [paper](https://dl.acm.org/doi/10.1145/3845989) on the history of Formal Methods in Brazil.
+   - **Action:** Luigia will invite Gustavo ASAP.
 
 4. **FM4All**
    - The Core Committee is in the final phase of defining the Knowledge Units for a Formal Methods Knowledge Area.
