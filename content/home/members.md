@@ -49,6 +49,7 @@ subtitle = ""
 
 The committee has members from all over the world:
 
+ - [Gustavo Carvalho](https://ghpc.github.io/), Universidade Federal de Pernambuco, Brazil
  - [Brijesh Dongol](https://brijeshdongol.github.io), University of Surrey, UK
  - [Catherine Dubois](http://www.ensiie.fr/~dubois), ENSIIE, France
  - [João F. Ferreira](http://joaoff.com), IST, University of Lisbon, Portugal
